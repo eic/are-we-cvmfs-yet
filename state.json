@@ -20267,5 +20267,20 @@
         "cvmfs-stratum-one.ihep.ac.cn": "1797749868"
       }
     }
+  },
+  {
+    "timestamp": "1797786229",
+    "fqrns": {
+      "singularity": {
+        "s1fnal-cvmfs.openhtc.io/cvmfs": "1797779711",
+        "s1ihep-cvmfs.openhtc.io/cvmfs": "1797779711",
+        "cvmfs-stratum-one.ihep.ac.cn": "1797779711"
+      },
+      "eic": {
+        "s1fnal-cvmfs.openhtc.io/cvmfs": "1797749868",
+        "s1ihep-cvmfs.openhtc.io/cvmfs": "1797749868",
+        "cvmfs-stratum-one.ihep.ac.cn": "1797749868"
+      }
+    }
   }
 ]
